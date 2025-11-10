@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.littlebug.mypicture.mapper.SpaceMapper">
+
+    <resultMap id="BaseResultMap" type="model.entity.Space">
+            <id property="id" column="id" />
+            <result property="spacename" column="spaceName" />
+            <result property="spacelevel" column="spaceLevel" />
+            <result property="maxsize" column="maxSize" />
+            <result property="maxcount" column="maxCount" />
+            <result property="totalsize" column="totalSize" />
+            <result property="totalcount" column="totalCount" />
+            <result property="userid" column="userId" />
+            <result property="createtime" column="createTime" />
+            <result property="edittime" column="editTime" />
+            <result property="updatetime" column="updateTime" />
+            <result property="isdelete" column="isDelete" />
+            <result property="spacetype" column="spaceType" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,spaceName,spaceLevel,maxSize,maxCount,totalSize,
+        totalCount,userId,createTime,editTime,updateTime,
+        isDelete,spaceType
+    </sql>
+</mapper>
